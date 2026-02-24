@@ -1,0 +1,79 @@
+body{
+    background: darksalmon;
+}
+h1{
+    color: black;
+    word-spacing: 10px;
+    letter-spacing: 20px;
+    text-align: center;
+}
+p{
+    text-align: center;
+    text-transform: lowercase;
+}
+/* box model*/
+h2{
+    background-color: brown;
+    color: white;
+    /*width and height*/
+    width: 1000px;
+    height:400px;
+    /*padding*/
+    padding-right: 50px;
+    padding-left: 50px;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    /*border*/
+    border-right:10px solid greenyellow ;
+    border-bottom: 10px solid green;
+    border-left: 10px solid blue;
+    border-top: 10px double black;
+    
+    
+}
+/*styling links*/
+a{
+    color:beige;
+    background-color: brown;
+    padding:10px;
+
+}
+a:hover{
+    background-color: gray;
+    color:white;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

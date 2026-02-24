@@ -1,0 +1,96 @@
+body{
+
+ background-color: rgb(14, 177, 199);
+
+}
+
+h1{
+
+ background-color: coral;
+
+ color: white;
+
+ word-spacing: 10px;
+
+ letter-spacing: 20px;
+
+}
+
+p{
+
+ text-align: center;
+
+ text-transform: lowercase;
+
+ text-decoration: overline;
+
+ line-height: 2;
+
+}
+
+/* box model */
+
+h2{
+
+ background-color: rgb(221, 94, 78);
+
+ color: white;
+
+ /* width and height adjustment */
+
+ width: 1000px;
+
+ height: 400px;
+
+ /* padding */
+
+ padding-right: 50px;
+
+ padding-left: 50px;
+
+ padding-top: 50px;
+
+ padding-bottom: 50px;
+
+ /* border */
+
+ border-right: 10px dotted red;
+
+ border-left: 10px solid green;
+
+ border-bottom: 10px groove black;
+
+ border-top: 10px double yellow;
+
+ /* margin */
+
+ margin-left: 50px;
+
+ margin-right: 50px;
+
+ margin-top: 30px;
+
+ margin-bottom: 50px;
+
+}
+
+/* styling links */
+
+a{
+
+ color: beige;
+
+ background-color: black;
+
+ padding: 10px;
+
+}
+
+a:hover{
+
+ background-color: gray;
+
+ color: white;
+
+}
+
